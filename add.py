@@ -1,4 +1,4 @@
-
+print("addition python program")
 name = input("Enter student name: ")
 
 m1 = int(input("Enter marks in Subject 1: "))
